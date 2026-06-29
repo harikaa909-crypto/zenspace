@@ -6,6 +6,9 @@ ZenSpace is an intelligent, secure, and context-aware stress-management concierg
 
 ## Assets
 
+### Project Thumbnail
+![Project Thumbnail](assets/project_thumbnail.png)
+
 ### Architecture Diagram
 ![Architecture Diagram](assets/architecture_diagram.png)
 
